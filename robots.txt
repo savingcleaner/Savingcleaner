@@ -1,0 +1,24 @@
+# robots.txt for Saving Cleaners Website
+# Allows search engines to crawl and index the site
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /different.html
+Allow: *.css
+Allow: *.js
+Allow: *.png
+Allow: *.jpg
+
+# Disallow admin or private areas (none in this case)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Crawl delay (optional - no delay for fast crawling)
+Crawl-delay: 0
+
+# Request rate
+Request-rate: 1/10s
